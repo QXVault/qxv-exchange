@@ -426,7 +426,7 @@ async fn full_lifecycle_register_kyc_deposit_order() {
         .oneshot(
             Request::builder()
                 .method("DELETE")
-                .uri(&format!("/orders/{}", order_id))
+                .uri(format!("/orders/{}", order_id))
                 .body(Body::empty())
                 .unwrap(),
         )
